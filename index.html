@@ -44,7 +44,22 @@ const EXTRA=[
 ["direction","dirección","The way an object moves or points.","A force can change an object's direction."],
 ["balanced forces","fuerzas equilibradas","Equal forces acting in opposite directions.","Balanced forces do not change an object's motion."],
 ["unbalanced forces","fuerzas desequilibradas","Forces that are not equal and can change motion.","Unbalanced forces can make an object speed up or change direction."],
-["simple machines","máquinas simples","Tools that make work easier.","Levers and pulleys are simple machines."]
+["simple machines","máquinas simples","Tools that make work easier.","Levers and pulleys are simple machines."],
+["burrow","madriguera","A hole or tunnel in the ground where an animal lives.","A groundhog lives in a burrow."],
+["pouch","bolsa o marsupio","A pocket of skin on the mother's body where a baby develops or is carried.","A kangaroo carries its baby in a pouch."],
+["embryo","embrión","A young animal in an early stage of development.","A mammal embryo develops inside its mother."],
+["lungs","pulmones","Organs used to breathe air.","Adult frogs breathe with lungs."],
+["weightless","ingrávido","Having no apparent weight because gravity does not pull on you in the usual way.","Astronauts can seem weightless in space."],
+["bar magnet","imán de barra","A magnet shaped like a bar, with a north pole and a south pole.","A bar magnet has two poles."],
+["forest","bosque","A habitat with many trees and plenty of rain.","Birds and trees live in a forest habitat."],
+["desert","desierto","A very dry habitat that may be hot during the day and cool at night.","Kangaroo rats live in the desert."],
+["wetland","humedal","A habitat with shallow water, such as ponds, lakes and streams.","Painted turtles live in wetland habitats."],
+["ocean","océano","A very large body of salt water.","Fish and coral live in the ocean."],
+["meter","metro","A metric unit used to measure length.","A meter stick measures length."],
+["centimeter","centímetro","A metric unit of length equal to one hundredth of a meter.","A ruler can measure centimeters."],
+["liter","litro","A metric unit used to measure volume; one liter equals 1,000 milliliters.","A bottle may hold one liter of water."],
+["milliliter","mililitro","A metric unit of volume; 1,000 milliliters equal one liter.","A small amount of medicine can be measured in milliliters."],
+["gram","gramo","A metric unit used to measure mass.","A paper clip has a mass of about one gram."] 
 ];
 const ALL=[...V,...EXTRA];
 document.getElementById("vlist").innerHTML=ALL.map(v=>'<div class="vocab"><strong>'+v[0]+'</strong><div class="tr">'+v[1]+'</div><p>'+v[2]+'</p><p class="es"><b>Example:</b> '+v[3]+'</p></div>').join("");
