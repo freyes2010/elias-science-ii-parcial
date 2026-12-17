@@ -42,9 +42,16 @@ const EXTRA=[
 ["freezing","congelación","A change from liquid to solid.","Water freezes into ice."],
 ["speed","rapidez","How fast an object moves.","A bicycle can increase its speed."],
 ["direction","dirección","The way an object moves or points.","A force can change an object's direction."],
-["balanced forces","fuerzas equilibradas","Equal forces acting in opposite directions.","Balanced forces do not change an object's motion."],
-["unbalanced forces","fuerzas desequilibradas","Forces that are not equal and can change motion.","Unbalanced forces can make an object speed up or change direction."],
 ["simple machines","máquinas simples","Tools that make work easier.","Levers and pulleys are simple machines."],
+["grassland","pradera","A habitat with grasses and a warm climate, as described in the notebook.","Grassland is one of the habitats in the notes."],
+["polar habitat","hábitat polar","A very cold habitat described in the notebook.","Polar regions have a cold climate."],
+["mountain habitat","hábitat de montaña","A habitat at high elevation with cold conditions, described in the notebook.","The mountain habitat is described in the notes."],
+["rainforest","selva tropical","A habitat with a warm, wet climate, described in the notebook.","The rainforest is one of the habitats in the notes."],
+["Newton's first law of motion","primera ley del movimiento de Newton","An object at rest stays at rest, and an object in motion stays in motion unless acted on by an outside force.","This law is written in Elías's notebook."],
+["Newton's second law of motion","segunda ley del movimiento de Newton","The notebook gives the relationship: force = mass × acceleration.","Force = mass × acceleration."],
+["Newton's third law of motion","tercera ley del movimiento de Newton","For every action, there is an equal and opposite reaction.","This statement appears in Elías's notebook."],
+["action-reaction","acción-reacción","The equal and opposite forces described in Newton's third law in the notebook.","Action and reaction are equal and opposite."]
+
 ["burrow","madriguera","A hole or tunnel in the ground where an animal lives.","A groundhog lives in a burrow."],
 ["pouch","bolsa o marsupio","A pocket of skin on the mother's body where a baby develops or is carried.","A kangaroo carries its baby in a pouch."],
 ["lungs","pulmones","Organs used to breathe air.","Adult frogs breathe with lungs."],
@@ -138,6 +145,10 @@ make("What can happen when more force is applied to a moving object?",["It can m
 make("Why can rubbing surfaces become warm?",["Friction produces heat","Gravity produces water","Magnetism removes energy","A lever changes matter"],0,"The book explains that friction between rubbing surfaces can produce heat."),
 make("Which simple machine is a wheel with jagged edges?",["Gear","Lever","Pulley","Inclined plane"],0,"A gear is a wheel with jagged edges."),
 make("Which simple machine can be used with a fulcrum to move an object?",["Lever","Screw","Wedge","Pulley"],0,"A lever moves around a fulcrum and can help move a load.")
+,
+make("According to Newton's first law in the notebook, an object at rest will...",["Stay at rest unless acted on by an outside force","Always begin moving","Lose its mass","Turn into a liquid"],0,"Elías's notebook states that an object at rest stays at rest until an outside force acts on it."),
+make("What formula is written for Newton's second law in the notebook?",["Force = mass × acceleration","Mass = force × volume","Force = length × time","Acceleration = volume × mass"],0,"The notebook gives the formula: force = mass × acceleration."),
+make("What does Newton's third law state in the notebook?",["Every action has an equal and opposite reaction","Every object always stays still","Gravity only pulls magnets","Mass changes when force is applied"],0,"The notebook states that for every action there is an equal and opposite reaction.")
 ],
 p43:[
 make("Anything that takes up space and has weight is called...",["Matter","Mass","Volume","Mixture"],0,"Matter takes up space and has weight."),
@@ -214,20 +225,20 @@ make("19. Why might you smell burning rubber if a car is driven without releasin
 make("20. Why can a magnet gather paper clips from a rug?",["Magnetism attracts the paper clips","Gravity changes paper clips into magnets","Friction makes paper clips disappear","The rug produces oxygen"],0,"A magnet attracts paper clips made from magnetic material.")
 ],
 review1:[
-make("Which statement describes matter?",["Anything that takes up space and has weight","Only liquids","Only living things","Anything that moves"],0,"The review defines matter as anything that takes up space and has weight."),
-make("Why are all objects alike?",["They are all made of matter","They all have the same shape","They all have the same mass","They are all liquids"],0,"Objects are alike because they are made of matter."),
-make("Which three properties can be measured?",["Length, volume and mass","Color, smell and sound only","Gravity, force and friction","Habitat, adaptation and life cycle"],0,"The review identifies length, volume and mass as measurable properties."),
-make("What happens when a liquid changes to a gas?",["It evaporates","It condenses","It freezes","It becomes a solid"],0,"Evaporation changes liquid into gas."),
-make("What is a physical change?",["A change in properties or state while remaining the same kind of matter","A change into a different kind of matter","A force that moves an object","A habitat"],0,"The material remains the same kind after a physical change."),
-make("What is a chemical change?",["Matter changes into a different kind of matter","A liquid changes shape in a cup","A solid is cut into pieces","A liquid evaporates"],0,"A chemical change produces a different kind of matter."),
-make("Which state has a definite shape and volume?",["Gas","Liquid","Solid","Water vapor"],2,"A solid has a definite shape and volume."),
-make("Anything that takes up space and has weight is...",["Matter","Mass","Volume","A mixture"],0,"The review defines matter as anything that takes up space and has weight."),
-make("The amount of space an object takes up is its...",["Mass","Volume","Length","Weight"],1,"Volume is the amount of space an object takes up."),
-make("In a chemical change, matter becomes...",["The same kind of matter","A different kind of matter","Only a liquid","A simple machine"],1,"A chemical change produces a different kind of matter."),
-make("Which state has a definite volume but no shape of its own?",["Solid","Gas","Liquid","Water vapor"],2,"A liquid has a definite volume but takes the shape of its container."),
-make("An object's _____ measures how much matter it contains.",["Length","Mass","Volume","Temperature"],1,"Mass is the amount of matter in an object."),
-make("Which state has no definite shape or volume?",["Solid","Liquid","Gas","Ice"],2,"A gas has no definite shape or volume."),
-make("When matter changes from a gas state to a liquid state, it...",["Evaporates","Condenses","Freezes","Melts"],1,"Condensation changes gas into liquid.")
+make("All objects are alike because they are...",["Made of matter","The same shape","The same size","All liquids"],0,"Page 35: all objects are made of matter."),
+make("Objects may be described by their...",["Properties","Habitats","Life cycles","Forces"],0,"Page 35: objects are described by their properties."),
+make("When matter changes state, it goes through a...",["Physical change","Chemical change","Life cycle","Magnetic change"],0,"Page 35: a change of state is a physical change."),
+make("A mixture is made of...",["Two or more kinds of matter placed together","Only one kind of matter","Only gases","Only solids"],0,"Page 35: a mixture contains two or more kinds of matter."),
+make("Matter in a solid state has...",["Definite shape and volume","Definite volume but no definite shape","No definite shape or volume","No mass"],0,"Page 35: a solid has a definite shape and volume."),
+make("When matter changes from liquid to gas, it...",["Evaporates","Condenses","Freezes","Melts"],0,"Page 35: liquid changing to gas is evaporation."),
+make("Which three properties of matter can be measured?",["Length, volume and mass","Color, smell and sound","Gravity, force and friction","Shape, habitat and life cycle"],0,"Page 35: length, volume and mass are measurable properties."),
+make("Anything that takes up space and has weight is...",["Matter","Mass","Volume","A mixture"],0,"Page 36, question 8: matter takes up space and has weight."),
+make("The amount of space an object takes up is its...",["Volume","Mass","Length","Weight"],0,"Page 36, question 9: volume is the amount of space an object takes up."),
+make("In a chemical change, matter becomes...",["A different kind of matter","The same kind of matter","Only a liquid","Only a solid"],0,"Page 36, question 10: matter becomes a different kind."),
+make("A liquid has...",["A definite volume but no definite shape of its own","A definite shape and volume","No definite shape or volume","No volume"],0,"Page 36, question 11: a liquid has definite volume but no shape of its own."),
+make("An object's _____ measures how much matter it contains.",["Mass","Length","Volume","Weight"],0,"Page 36, question 12: mass measures how much matter an object contains."),
+make("Matter in the gas state has...",["No definite shape or volume","A definite shape and volume","A definite shape only","A definite volume only"],0,"Page 36, question 13: gas has no definite shape or volume."),
+make("When matter changes from gas to liquid, it...",["Condenses","Evaporates","Freezes","Melts"],0,"Page 36, question 14: gas changing to liquid is condensation.")
 ],
 review2:[
 make("A force is...",["A push or a pull","A kind of habitat","The amount of matter","A state of matter"],0,"A force is a push or a pull."),
